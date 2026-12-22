@@ -4,5 +4,5 @@ Autorské aforismy, úvahy a postřehy o lidech a pro lidi – **Karel Janděra 
 
 ---
 
-### I.
+### I/01.
 „Někdy stačí centimetr, abychom byli o metr dál.“
